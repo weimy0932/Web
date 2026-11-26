@@ -16,7 +16,8 @@
     <!-- ========== jQuery CDN ========== -->
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <!-- ========== 自定义样式 ========== -->
-    <link rel="stylesheet" href="..\css\login.css">
+     <link rel="stylesheet" href="..\css\base.css" type="text/css">
+    <link rel="stylesheet" href="..\css\login.css" type="text/css">
 </head>
 <body>
     <div id="top">
@@ -26,7 +27,36 @@
         <span>欢迎登录</span>
     </div>
     <div id="main">
-    
+        <!-- ===== 以下为新增登录卡片 ===== -->
+        <div class="login-bg" style="background-image: url('../images/regist.jpg');"></div>
+        <div class="login-card">
+            <div class="login-tabs">
+                <a href="#" class="tab active">登录</a>
+                <a href="#" class="tab">新用户注册</a>
+            </div>
+            <form class="login-form" action="#" method="post">
+                <div class="form-item">
+                    <input type="text" class="form-input" placeholder="请输入您的用户名">
+                    <img class="input-icon" src="..\images\login\user.png" alt="用户图标">
+                </div>
+                <div class="form-item">
+                    <input type="password" class="form-input" placeholder="请输入您的密码">
+                    <img class="input-icon" src="..\images\login\password.png" alt="锁图标">
+                </div>
+                <div class="form-item">
+                    <input type="text" class="form-input" placeholder="请输入验证码">
+                </div>
+                <div class="form-row">
+                    <label class="remember">
+                        <input type="checkbox">
+                        <span>自动登录</span>
+                    </label>
+                    <a href="#" class="forgot">忘记密码？</a>
+                </div>
+                <button type="submit" class="btn-login">登录</button>
+            </form>
+        </div>
+        <!-- ===== 新增结束 ===== -->
     </div>
     <div id="bottom">
         
